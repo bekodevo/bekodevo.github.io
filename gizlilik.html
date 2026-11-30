@@ -1,30 +1,74 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gizlilik Politikası</title>
+<title>Privacy Policy – Kampanyalarca Yükleyici</title>
 <style>
   body { margin:0; background:#FAF7F2; color:#1D1B2F; font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
-  main { max-width:720px; margin:0 auto; padding:48px 16px; }
+  main { max-width:760px; margin:0 auto; padding:40px 16px 64px; }
+  h1 { font-size:1.8rem; margin-bottom:4px; }
+  h2 { font-size:1.15rem; margin-top:28px; border-bottom:1px solid #E6E1D8; padding-bottom:4px; }
+  .tr { color:#5E5A70; font-size:.95rem; }
   a { color:#C81E5B; }
+  .meta { color:#5E5A70; }
 </style>
 </head>
 <body>
 <main>
-<h1>Kampanyalarca Yükleyici — Gizlilik Politikası</h1>
-<p>Son güncelleme: 30 Kasım 2026</p>
-<p>Kampanyalarca Yükleyici, yalnızca Kampanyalarca YouTube kanalının sahibinin kendi kanalına video yüklemek
-için kullandığı dahili bir araçtır. Uygulama yalnızca kanal sahibinin Google hesabıyla yetki alır; başka hiçbir
-kullanıcının verisine erişmez, veri toplamaz, paylaşmaz veya satmaz.</p>
-<p>YouTube API Hizmetleri aracılığıyla yalnızca kanal sahibinin kendi videolarının kimliği, başlığı ve yayın
-durumu, yayın takvimini yönetmek amacıyla kanal sahibinin özel sunucusunda saklanır. Erişim yetkisi
-<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> adresinden istenildiği
-an kaldırılabilir.</p>
-<p>Uygulama YouTube API Hizmetlerini kullanır; <a href="https://www.youtube.com/t/terms">YouTube Hizmet Şartları</a>
-ve <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> geçerlidir.</p>
-<p>İletişim: <a href="mailto:kampanyalarca@gmail.com">kampanyalarca@gmail.com</a></p>
-<p><a href="index.html">← Ana sayfa</a></p>
+<h1>Privacy Policy — Kampanyalarca Yükleyici</h1>
+<p class="meta">Last updated / Son güncelleme: 1 December 2026 · Contact / İletişim:
+<a href="mailto:kampanyalarca@gmail.com">kampanyalarca@gmail.com</a></p>
+
+<h2>1. Who we are / Biz kimiz</h2>
+<p>"Kampanyalarca Yükleyici" (the "API Client") is an internal tool used only by the owner of the Kampanyalarca
+YouTube channel (<a href="https://www.youtube.com/@kampanyalarca">youtube.com/@kampanyalarca</a>) to upload videos
+to that same channel. It has no other users and no public interface.</p>
+<p class="tr">Kampanyalarca Yükleyici, yalnızca Kampanyalarca YouTube kanalının sahibinin kendi kanalına video
+yüklemek için kullandığı dahili bir araçtır; başka kullanıcısı ve herkese açık arayüzü yoktur.</p>
+
+<h2>2. Use of YouTube API Services / YouTube API Hizmetlerinin kullanımı</h2>
+<p>This API Client uses <strong>YouTube API Services</strong>. By using it, the user agrees to be bound by the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. The
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a> also applies.</p>
+<p class="tr">Bu uygulama YouTube API Hizmetlerini kullanır. Kullanan kişi YouTube Hizmet Şartları'nı kabul etmiş
+sayılır; Google Gizlilik Politikası da geçerlidir.</p>
+
+<h2>3. Information we access, use and store / Erişilen, kullanılan ve saklanan bilgiler</h2>
+<ul>
+  <li><strong>Accessed:</strong> only the channel owner's own Google/YouTube account, via OAuth 2.0 with the scopes
+  <code>youtube.upload</code> and <code>youtube.readonly</code>.</li>
+  <li><strong>Used for:</strong> uploading the owner's own videos and thumbnails, setting their scheduled publish
+  time, and reading back the upload status of those videos.</li>
+  <li><strong>Stored:</strong> the OAuth token (on the owner's private computer/server, readable only by the owner)
+  and, for each uploaded video, its YouTube video ID, title and publish status, to track the publishing schedule.</li>
+  <li><strong>Not collected:</strong> no data about other users or channels, no analytics of viewers, no cookies,
+  no advertising identifiers. Nothing is sold or shared with third parties.</li>
+</ul>
+<p class="tr">Yalnızca kanal sahibinin kendi hesabına OAuth 2.0 ile (youtube.upload, youtube.readonly) erişilir.
+Saklanan veriler: OAuth anahtarı ve yüklenen her videonun kimliği, başlığı ve yayın durumu. Başka kullanıcıların
+verisi toplanmaz, paylaşılmaz veya satılmaz; çerez kullanılmaz.</p>
+
+<h2>4. Data retention and deletion / Saklama süresi ve silme</h2>
+<ul>
+  <li>Stored YouTube API data (video IDs, titles, publish status) is kept only as long as needed to manage the
+  publishing schedule and is <strong>deleted or refreshed at least every 30 days</strong>.</li>
+  <li>If access is revoked, all stored YouTube API data and the OAuth token are <strong>deleted within 7 days</strong>.</li>
+  <li>Deletion requests can be sent to <a href="mailto:kampanyalarca@gmail.com">kampanyalarca@gmail.com</a> and are
+  completed within 7 days.</li>
+</ul>
+<p class="tr">Saklanan YouTube API verileri en geç 30 günde bir silinir veya yenilenir. Erişim kaldırılırsa tüm
+veriler ve anahtar 7 gün içinde silinir. Silme talepleri kampanyalarca@gmail.com adresine iletilebilir.</p>
+
+<h2>5. Revoking access / Erişimi kaldırma</h2>
+<p>Access granted to this API Client can be revoked at any time from the Google security settings page:
+<a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.</p>
+<p class="tr">Bu uygulamaya verilen erişim, Google güvenlik ayarları sayfasından istenildiği an kaldırılabilir.</p>
+
+<h2>6. Changes / Değişiklikler</h2>
+<p>Any change to this policy will be published on this page with a new "last updated" date.</p>
+
+<p><a href="index.html">← Home / Ana sayfa</a></p>
 </main>
 </body>
 </html>
